@@ -26,3 +26,25 @@ I hope it gets across well…
 **Keywords**
 
 Humanoid Robotics • Legged Locomotion • BirdBot • Reinforcement Learning • Imitation Learning • Observational Learning • Embodied Intelligence
+
+## Repository Structure
+
+```text
+docs/                 Project goals, glossary, and safety notes
+research/
+  literature/         Notes on related work
+  notes/              Open questions and research ideas
+design/
+  mechanisms/         Mechanical concepts and component notes
+  system.md           Planned system overview
+experiments/          Experiment plans, configurations, and results
+src/
+  control/            Robot control and locomotion code
+  learning/           Imitation- and reinforcement-learning code
+tests/                Automated tests
+data/                 Dataset documentation (large data is stored separately)
+```
+
+The project is exploratory: these directories are starting points, not a
+commitment to a particular implementation. See [research goals](docs/research-goals.md)
+and [experiment notes](experiments/README.md) to get started.
