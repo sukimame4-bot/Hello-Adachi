@@ -26,3 +26,37 @@ I hope it gets across well…
 **Keywords**
 
 Humanoid Robotics • Legged Locomotion • BirdBot • Reinforcement Learning • Imitation Learning • Observational Learning • Embodied Intelligence
+
+## Repository Structure
+
+```text
+/
+├── README.md
+├── docs/
+│   ├── research-goals.md      # 目標・未解決の問い
+│   ├── glossary.md            # 用語集
+│   └── safety.md              # 実機実験の安全方針
+├── research/
+│   ├── literature/
+│   │   ├── locomotion.md      # BirdBot、歩行、受動機構
+│   │   └── learning.md        # 模倣学習、強化学習など
+│   └── notes/                 # 論文やアイデアのメモ
+├── design/
+│   ├── mechanisms/            # 脚機構、CAD、部品表
+│   └── system.md              # センサー・アクチュエーター構成
+├── experiments/
+│   └── YYYY-MM-DD-name/
+│       ├── README.md          # 仮説、条件、結果
+│       └── config.yaml
+├── src/
+│   ├── control/               # 制御・歩行
+│   └── learning/              # 模倣学習・強化学習
+├── tests/
+└── data/
+    └── README.md              # データの入手方法・形式（実データは必要に応じて別管理）
+```
+
+`YYYY-MM-DD-name/` is a naming pattern for future experiments, not an experiment
+that has already been run. This structure is a starting point, not a commitment
+to a particular implementation. See [research goals](docs/research-goals.md) and
+[experiment notes](experiments/README.md) to get started.
